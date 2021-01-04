@@ -3,7 +3,7 @@ This repository hosts the code for parsing and processing ground motion data, wh
 ## Outline
 
 - [Home](https://github.com/usgs/groundmotion-processing/wiki)  
-- Installation
+- [Installation](Installation)
 - Configuration and projects
 - The gmp command
   - Assemble raw data and organize it into an ASDF file
