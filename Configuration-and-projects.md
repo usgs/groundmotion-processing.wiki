@@ -1,4 +1,24 @@
-The `eqprocess` command line program makes use of "projects". A project simply defines a data directory and a configuration file, and you can configure as many projects as you want. The first time you run the `eqprocess` command you will be prompted to create project, but you can also create a new one any time using the `projects` subcommand with the `-c` flag for "create" and you will be prompted to enter some basic information:
+The `eqprocess` command line program makes use of "projects". A project simply defines a data directory and a configuration file, and you can configure as many projects as you want, and it is possible for projects to share config directories. There are two ways to manage projects:
+  1. By "initializing" a directory (with `eqprocess init`). This will create `conf` and `data` subdirectories. When the `eqprocess` command is called from this project directory, it will use these subdirectories to manage data and the configuration options. We refer to these projects as ***directory projects***. 
+  2. By creating projects (with `eqprocess projects -c`) for which the data and config files can be set to any arbitrary directory on your system. These projects can be selected for use with the `eqprocess` command regardless of the directory where the command is invoked. We refer to these projects as ***system-level projects***.
+
+If you run the `eqprocess` command in a directory that is not a *directory project*, and you have not configured any *system-level* projects, then you will be prompted to create project. You will be given the option to create a directory or system-level project. 
+
+This is an example session for creating a *directory project*:
+```
+$ eqprocess init
+INFO 2021-01-04 21:55:27 | eqprocess.__init__: Logging level includes INFO.
+INFO 2021-01-04 21:55:27 | init.main: Running subcommand 'init'
+
+Created project: Project: local
+	Conf Path: /Users/mrmanager/eqprocess_dir/conf
+	Data Path: /Users/mrmanager/eqprocess_dir/data
+Please enter your name and email. This informaitn will be added to the config file and reported in the provenance of the data processed in this project.
+	Name: Mr Manager
+	Email: mrmanager@gmprocess.org
+```
+
+This is an example session for creating a *system-level project*:
 ```
 $ eqprocess projects -c
 INFO 2021-01-04 13:40:15 | eqprocess.__init__: Logging level includes INFO.
@@ -19,7 +39,7 @@ Please enter your name and email. This informaitn will be added to the config fi
 	Email: mrmanager@gmprocess.org
 ```
 
-To see all of the `assemble` arguments, you can use the help flag:
+To see all of the `projects` arguments, you can use the help flag:
 ```
 $ eqprocess projects -h
 usage: eqprocess projects [-h] [-l] [-s PROJECT] [-c] [-d PROJECT]
