@@ -1,9 +1,9 @@
-The `gmp` command is the main way to use this code from the command line. There are numerous subcommands, which are described by the help for the `gmp` command:
+The `eqprocess` command is the main way to use this code from the command line. There are numerous subcommands, which are described by the help for the `eqprocess` command:
 ```
-$ gmp -h
-usage: gmp [-h] [-d | -q] [-v] <command> <aliases> ...
+$ eqprocess -h
+usage: eqprocess [-h] [-d | -q] [-v] <command> <aliases> ...
 
-gmp is a program for retrieving and processing ground motion records, as well
+eqprocess is a program for retrieving and processing ground motion records, as well
 as exporting commonly used station and waveform parameters for earthquake
 hazard analysis.
 
@@ -34,16 +34,16 @@ Subcommands:
                         Generate summary report (latex required).
     process_waveforms (process)
                         Process waveform data.
-    projects (proj)     Manage gmp projects.
+    projects (proj)     Manage eqprocess projects.
 ```
 Note that many of the subcommands include aliases for more concise command line calls. 
 
 Each subcommand also has it's own arguments, which are described by their help entry. For example:
 ```
-$ gmp assemble -h
-usage: gmp assemble [-h] [-e EVENTID [EVENTID ...]] [-t TEXTFILE]
-                    [--info ID TIME LAT LON DEPTH MAG MAG_TYPE]
-                    [-d DATA_SOURCE] [-o]
+$ eqprocess assemble -h
+usage: eqprocess assemble [-h] [-e EVENTID [EVENTID ...]] [-t TEXTFILE]
+                          [--info ID TIME LAT LON DEPTH MAG MAG_TYPE]
+                          [-d DATA_SOURCE] [-o]
 
 optional arguments:
   -h, --help            show this help message and exit
