@@ -1,11 +1,10 @@
-The `eqprocess` command is the main way to use this code from the command line. There are numerous subcommands, which are described by the help for the `eqprocess` command:
+The `gmrecords` command is the main way to use this code from the command line. There are numerous subcommands, which are described by the help for the `eqprocess` command:
 ```
-$ eqprocess -h
-usage: eqprocess [-h] [-d | -q] [-v] <command> <aliases> ...
+$ gmrecords -h
+usage: gmrecords [-h] [-d | -q] [-v] <command> <aliases> ...
 
-eqprocess is a program for retrieving and processing ground motion records, as well
-as exporting commonly used station and waveform parameters for earthquake
-hazard analysis.
+gmp is a program for retrieving and processing ground motion records, as well as exporting commonly used station and waveform parameters for
+earthquake hazard analysis.
 
 optional arguments:
   -h, --help            show this help message and exit
@@ -32,35 +31,29 @@ Subcommands:
                         Generate multi-event "regression" plot.
     generate_report (report)
                         Generate summary report (latex required).
+    init                Initialize the current directory as a gmprocess project directory.
     process_waveforms (process)
                         Process waveform data.
-    projects (proj)     Manage eqprocess projects.
+    projects (proj)     Manage gmrecords projects.
 ```
 Note that many of the subcommands include aliases for more concise command line calls. 
 
 Each subcommand also has it's own arguments, which are described by their help entry. For example:
 ```
-$ eqprocess assemble -h
-usage: eqprocess assemble [-h] [-e EVENTID [EVENTID ...]] [-t TEXTFILE]
-                          [--info ID TIME LAT LON DEPTH MAG MAG_TYPE]
-                          [-d DATA_SOURCE] [-o]
+$ gmrecords assemble -h
+usage: gmrecords assemble [-h] [-e EVENTID [EVENTID ...]] [-t TEXTFILE] [--info ID TIME LAT LON DEPTH MAG MAG_TYPE] [-d DATA_SOURCE] [-o]
 
 optional arguments:
   -h, --help            show this help message and exit
   -e EVENTID [EVENTID ...], --eventid EVENTID [EVENTID ...]
-                        Comcat event ID. If None (default) all events in
-                        project data directory will be used.
+                        Comcat event ID. If None (default) all events in project data directory will be used.
   -t TEXTFILE, --textfile TEXTFILE
-                        Text file containing lines of ComCat Event IDs or
-                        event information (ID TIME LAT LON DEPTH MAG).
+                        Text file containing lines of ComCat Event IDs or event information (ID TIME LAT LON DEPTH MAG).
   --info ID TIME LAT LON DEPTH MAG MAG_TYPE
-                        Single event information as ID TIME(YYYY-MM-
-                        DDTHH:MM:SS) LAT LON DEP MAG.
+                        Single event information as ID TIME(YYYY-MM-DDTHH:MM:SS) LAT LON DEP MAG.
   -d DATA_SOURCE, --data-source DATA_SOURCE
-                        Where to look for data. If None (default), assemble
-                        raw data already present in the project directory; If
-                        "download", use online data fetches; Or provide a path
-                        to a directory containing data
+                        Where to look for data. If None (default), assemble raw data already present in the project directory; If
+                        "download", use online data fetches; Or provide a path to a directory containing data
   -o, --overwrite       Overwrite results if they exist.
 ```
 
