@@ -3,8 +3,8 @@ The `gmrecords` command is the main way to use this code from the command line. 
 $ gmrecords -h
 usage: gmrecords [-h] [-d | -q] [-v] <command> <aliases> ...
 
-gmp is a program for retrieving and processing ground motion records, as well as exporting commonly used station and waveform parameters for
-earthquake hazard analysis.
+gmp is a program for retrieving and processing ground motion records, as well as exporting
+commonly used station and waveform parameters for earthquake hazard analysis.
 
 optional arguments:
   -h, --help            show this help message and exit
