@@ -5,7 +5,7 @@ This repository hosts the code for parsing and processing ground motion data, wh
 - [Home](https://github.com/usgs/groundmotion-processing/wiki)  
 - [Installation](Installation)
 - [Configuration and projects](Configuration-and-projects)
-- [The "eqprocess" command](The-"eqprocess"-command)
+- [The "gmrecords" command](The-"gmrecords"-command)
   - Assemble data
   - Process waveform data
   - Compute station metrics
