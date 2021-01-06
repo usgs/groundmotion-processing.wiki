@@ -6,23 +6,25 @@ If you run the `eqprocess` command in a directory that is not a *directory proje
 
 This is an example session for creating a *directory project*:
 ```
-$ eqprocess init
-INFO 2021-01-04 21:55:27 | eqprocess.__init__: Logging level includes INFO.
-INFO 2021-01-04 21:55:27 | init.main: Running subcommand 'init'
+$ gmrecords init
+INFO 2021-01-06 16:38:40 | gmrecords.__init__: Logging level includes INFO.
+INFO 2021-01-06 16:38:40 | init.main: Running subcommand 'init'
 
 Created project: Project: local
-	Conf Path: /Users/mrmanager/eqprocess_dir/conf
-	Data Path: /Users/mrmanager/eqprocess_dir/data
-Please enter your name and email. This informaitn will be added to the config file and reported in the provenance of the data processed in this project.
+	Conf Path: /Users/emthompson/test_eqprocess/conf
+	Data Path: /Users/emthompson/test_eqprocess/data
+Please enter your name and email. This informaitn will be added
+to the config file and reported in the provenance of the data
+processed in this project.
 	Name: Mr Manager
-	Email: mrmanager@gmprocess.org
+	Email: mrmanager@gmrpocess.org
 ```
 
 This is an example session for creating a *system-level project*:
 ```
-$ eqprocess projects -c
-INFO 2021-01-04 13:40:15 | eqprocess.__init__: Logging level includes INFO.
-INFO 2021-01-04 13:40:15 | projects.main: Running subcommand 'projects'
+$ gmrecords projects -c
+INFO 2021-01-06 16:41:21 | gmrecords.__init__: Logging level includes INFO.
+INFO 2021-01-06 16:41:21 | projects.main: Running subcommand 'projects'
 Please enter a project title: default
 You will be prompted to supply two directories for this project:
  - A *config* path, which will store the gmprocess config files.
@@ -32,9 +34,11 @@ Please enter the conf path: [/Users/mrmanager/gmprocess_projects/default/conf]
 Please enter the data path: [/Users/mrmanager/gmprocess_projects/default/data]
 
 Created project: Project: default
-	Conf Path: /Users/emthompson/gmprocess_projects/default/conf
-	Data Path: /Users/emthompson/gmprocess_projects/default/data
-Please enter your name and email. This informaitn will be added to the config file and reported in the provenance of the data processed in this project.
+	Conf Path: /Users/mrmanager/gmprocess_projects/default/conf
+	Data Path: /Users/mrmanager/gmprocess_projects/default/data
+Please enter your name and email. This informaitn will be added
+to the config file and reported in the provenance of the data
+processed in this project.
 	Name: Mr Manager
 	Email: mrmanager@gmprocess.org
 ```
