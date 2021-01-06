@@ -11,8 +11,8 @@ INFO 2021-01-06 16:38:40 | gmrecords.__init__: Logging level includes INFO.
 INFO 2021-01-06 16:38:40 | init.main: Running subcommand 'init'
 
 Created project: Project: local
-	Conf Path: /Users/emthompson/test_eqprocess/conf
-	Data Path: /Users/emthompson/test_eqprocess/data
+	Conf Path: /Users/mrmanager/test_eqprocess/conf
+	Data Path: /Users/mrmanager/test_eqprocess/data
 Please enter your name and email. This informaitn will be added
 to the config file and reported in the provenance of the data
 processed in this project.
