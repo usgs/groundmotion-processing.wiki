@@ -41,19 +41,23 @@ Note that many of the subcommands include aliases for more concise command line 
 Each subcommand also has it's own arguments, which are described by their help entry. For example:
 ```
 $ gmrecords assemble -h
-usage: gmrecords assemble [-h] [-e EVENTID [EVENTID ...]] [-t TEXTFILE] [--info ID TIME LAT LON DEPTH MAG MAG_TYPE] [-d DATA_SOURCE] [-o]
+usage: gmrecords assemble [-h] [-e EVENTID [EVENTID ...]] [-t TEXTFILE]
+                          [--info ID TIME LAT LON DEPTH MAG MAG_TYPE] [-d DATA_SOURCE] [-o]
 
 optional arguments:
   -h, --help            show this help message and exit
   -e EVENTID [EVENTID ...], --eventid EVENTID [EVENTID ...]
-                        Comcat event ID. If None (default) all events in project data directory will be used.
+                        Comcat event ID. If None (default) all events in project data directory
+                        will be used.
   -t TEXTFILE, --textfile TEXTFILE
-                        Text file containing lines of ComCat Event IDs or event information (ID TIME LAT LON DEPTH MAG).
+                        Text file containing lines of ComCat Event IDs or event information (ID
+                        TIME LAT LON DEPTH MAG).
   --info ID TIME LAT LON DEPTH MAG MAG_TYPE
                         Single event information as ID TIME(YYYY-MM-DDTHH:MM:SS) LAT LON DEP MAG.
   -d DATA_SOURCE, --data-source DATA_SOURCE
-                        Where to look for data. If None (default), assemble raw data already present in the project directory; If
-                        "download", use online data fetches; Or provide a path to a directory containing data
+                        Where to look for data. If None (default), assemble raw data already
+                        present in the project directory; If "download", use online data fetches;
+                        Or provide a path to a directory containing data
   -o, --overwrite       Overwrite results if they exist.
 ```
 
