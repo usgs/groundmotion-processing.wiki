@@ -19,6 +19,7 @@ Subcommands:
                         Compute station metrics.
     compute_waveform_metrics (wm)
                         Compute waveform metrics.
+    download            Download data and organize it in the project data directory.
     export_failure_tables (ftables)
                         Export failure tables.
     export_metric_tables (mtables)
