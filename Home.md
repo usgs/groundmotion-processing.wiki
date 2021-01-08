@@ -12,7 +12,7 @@ This repository hosts the code for retrieving, parsing, and processing ground mo
   - [Assemble Data](Assemble-Data)
   - [Process Waveform Data](Process-Waveform-Data)
   - [Generate Summary Report](Generate-Summary-Report)
-  - Compute Station Metrics
+  - [Compute Station Metrics](Compute-Station-Metrics)
   - Compute Waveform Metrics
   - Export Failure Tables
   - Export Metric Tables
