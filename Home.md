@@ -11,6 +11,7 @@ This repository hosts the code for parsing and processing ground motion data, wh
   - [Download Data](Download-Data)
   - [Assemble Data](Assemble-Data)
   - [Process Waveform Data](Process-Waveform-Data)
+  - [Generate Summary Report](Generate-Summary-Report)
   - Compute Station Metrics
   - Compute Waveform Metrics
   - Export Failure Tables
@@ -18,6 +19,5 @@ This repository hosts the code for parsing and processing ground motion data, wh
   - Export Provenance Tables
   - Export Files for ShakeMap Input
   - Generate Multi-Event "Regression" Plot
-  - Generate Summary Report
 
 
