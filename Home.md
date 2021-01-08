@@ -1,6 +1,6 @@
 > :warning: This Wiki is under construction and not yet complete!
 
-This repository hosts the code for parsing and processing ground motion data, which we refer to as ***gmprocess*** for short. This wiki is mean to be a quick start guide, demonstrating how to install and configure the code, including some basic examples. More extensive documentation can be found in the [manual](https://usgs.github.io/groundmotion-processing/).
+This repository hosts the code for retrieving, parsing, and processing ground motion data, which we refer to as ***gmprocess*** for short. This wiki is mean to be a very brief *quick start guide*, demonstrating how to install and configure the code, including some basic examples. More extensive documentation can be found in the [manual](https://usgs.github.io/groundmotion-processing/).
 
 ## Outline
 
