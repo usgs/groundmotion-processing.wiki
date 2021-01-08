@@ -22,8 +22,8 @@ $ gmrecords process
 INFO 2021-01-07 19:33:12 | gmrecords.__init__: Logging level includes INFO.
 --------------------------------------------------------------------------------
 Project: __local__
-	Conf Path: /Users/emthompson/gmrecords_test/conf
-	Data Path: /Users/emthompson/gmrecords_test/data
+	Conf Path: /Users/mrmanager/gmrecords_test/conf
+	Data Path: /Users/mrmanager/gmrecords_test/data
 --------------------------------------------------------------------------------
 INFO 2021-01-07 19:33:12 | process_waveforms.main: Running subcommand 'process_waveforms'
 INFO 2021-01-07 19:33:12 | process_waveforms.main: Processing tag: 20210108023312
