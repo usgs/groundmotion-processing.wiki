@@ -8,16 +8,16 @@ This repository hosts the code for parsing and processing ground motion data, wh
 - [Installation](Installation)
 - [Configuration and projects](Configuration-and-projects)
 - [The "gmrecords" command](The-"gmrecords"-command)
-  - [Download data](Download-Data)
-  - [Assemble data](Assemble-Data)
-  - Process waveform data
-  - Compute station metrics
-  - Compute waveform metrics
-  - Export failure tables
-  - Export metric tables
-  - Export provenance tables
-  - Export files for ShakeMap input
-  - Generate multi-event "regression" plot
-  - Generate summary report
+  - [Download Data](Download-Data)
+  - [Assemble Data](Assemble-Data)
+  - Process Waveform Data
+  - Compute Station Metrics
+  - Compute Waveform Metrics
+  - Export Failure Tables
+  - Export Metric Tables
+  - Export Provenance Tables
+  - Export Files for ShakeMap Input
+  - Generate Multi-Event "Regression" Plot
+  - Generate Summary Report
 
 
