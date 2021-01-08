@@ -10,7 +10,7 @@ This repository hosts the code for parsing and processing ground motion data, wh
 - [The "gmrecords" command](The-"gmrecords"-command)
   - [Download Data](Download-Data)
   - [Assemble Data](Assemble-Data)
-  - Process Waveform Data
+  - [Process Waveform Data](Process-Waveform-Data)
   - Compute Station Metrics
   - Compute Waveform Metrics
   - Export Failure Tables
