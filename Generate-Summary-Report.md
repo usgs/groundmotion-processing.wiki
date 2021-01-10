@@ -1,5 +1,5 @@
 After processing records it is often useful to review which streams failed and why. This can be done with the `generate_report` (or `report` for short) subcommand. It's arguments are
-```
+```console
 $ gmrecords report -h
 usage: gmrecords generate_report [-h] [-e EVENTID [EVENTID ...]] [-l LABEL]
 
@@ -14,7 +14,7 @@ optional arguments:
                         are multiple remaining labels then we will prmpt you to select one.
 ```
 To generate the report
-```
+```console
 $ gmrecords report
 INFO 2021-01-07 19:34:20 | gmrecords.__init__: Logging level includes INFO.
 --------------------------------------------------------------------------------
