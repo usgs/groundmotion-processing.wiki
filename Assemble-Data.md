@@ -1,5 +1,5 @@
 The `assemble` subcommand collects the data in the `raw` directory and organizes it into an ASDF file. The subcommand arguments are:
-```
+```console
 $ gmrecords assemble -h
 usage: gmrecords assemble [-h] [-e EVENTID [EVENTID ...]] [-o]
 
@@ -11,7 +11,7 @@ optional arguments:
   -o, --overwrite       Overwrite results if they exist.
 ```
 We can simply run `assemble` without any arguments:
-```
+```console
 $ gmrecords assemble
 INFO 2021-01-06 20:55:51 | gmrecords.__init__: Logging level includes INFO.
 --------------------------------------------------------------------------------
@@ -46,7 +46,7 @@ File type: Workspace
 	/Users/mrmanager/gmrecords_test/data/ci38038071/workspace.h5
 ```
 The terminal message indicates the path to the ASDF workspace file that was created, and it can all be seen in the directory tree:
-```
+```console
 $ tree .
 .
 ├── conf
