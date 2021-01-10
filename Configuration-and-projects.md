@@ -5,7 +5,7 @@ The `eqprocess` command line program makes use of "projects". A project simply d
 If you run the `eqprocess` command in a directory that is not a *directory project*, and you have not configured any *system-level* projects, then you will be prompted to create project. You will be given the option to create a directory or system-level project. 
 
 This is an example session for creating a *directory project*:
-```
+```console
 $ gmrecords init
 INFO 2021-01-06 16:38:40 | gmrecords.__init__: Logging level includes INFO.
 INFO 2021-01-06 16:38:40 | init.main: Running subcommand 'init'
@@ -21,7 +21,7 @@ processed in this project.
 ```
 
 This is an example session for creating a *system-level project*:
-```
+```console
 $ gmrecords projects -c
 INFO 2021-01-06 16:41:21 | gmrecords.__init__: Logging level includes INFO.
 INFO 2021-01-06 16:41:21 | projects.main: Running subcommand 'projects'
@@ -44,7 +44,7 @@ processed in this project.
 ```
 
 To see all of the `projects` arguments, you can use the help flag:
-```
+```console
 $ eqprocess projects -h
 usage: eqprocess projects [-h] [-l] [-s PROJECT] [-c] [-d PROJECT]
 
