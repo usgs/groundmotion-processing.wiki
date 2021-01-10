@@ -3,8 +3,8 @@ There are two supported methods for installation: building from the source code,
 ### Installation with conda
 
 This is the simpler method. To create a "gmprocess" virtual environment:
-```shell
-conda create -n gmprocess gmprocess
+```console
+$ conda create -n gmprocess gmprocess
 ```
 
 
@@ -12,12 +12,12 @@ conda create -n gmprocess gmprocess
 
 This requires that you have a c compiler installed.
 
-```shell
-git clone https://github.com/usgs/groundmotion-processing.git
-cd groundmotion-processing
-bash install.sh
+```console
+$ git clone https://github.com/usgs/groundmotion-processing.git
+$ cd groundmotion-processing
+$ bash install.sh
 ```
 Optionally, you can also run tests using pytest:
-```shell
-pytest .
+```console
+$ pytest .
 ```
