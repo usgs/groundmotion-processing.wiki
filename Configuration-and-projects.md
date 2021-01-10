@@ -45,12 +45,12 @@ processed in this project.
 
 To see all of the `projects` arguments, you can use the help flag:
 ```console
-$ eqprocess projects -h
-usage: eqprocess projects [-h] [-l] [-s PROJECT] [-c] [-d PROJECT]
+$ gmrecords projects -h
+usage: gmrecords projects [-h] [-l] [-s PROJECT] [-c] [-d PROJECT]
 
 optional arguments:
   -h, --help            show this help message and exit
-  -l, --list            List all configured eqprocess projects.
+  -l, --list            List all configured gmrecords projects.
   -s PROJECT, --switch PROJECT
                         Switch from current project to PROJECT.
   -c, --create          Create a project and switch to it.
