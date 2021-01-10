@@ -1,7 +1,7 @@
 The `process_waveforms` (or just `process` for short) subcommand reads in the raw data from the ASDF workspace files that were created by the `assemble` subcommand, and then applies the waveform processing steps that are specified the the config file (in the `processing` section). The processed waveforms are then added to the ASDF workspace file.
 
 The process subcommand arguments are
-```
+```console
 $ gmrecords process -h
 usage: gmrecords process_waveforms [-h] [-e EVENTID [EVENTID ...]] [-l LABEL] [-n n]
 
@@ -17,7 +17,7 @@ optional arguments:
                         Number of parallel processes to run over events.
 ```
 Note that specifying a label is useful if you plan to include multiple processing versions within a given project. We apply the default processing options in the following session
-```
+```console
 $ gmrecords process
 INFO 2021-01-07 19:33:12 | gmrecords.__init__: Logging level includes INFO.
 --------------------------------------------------------------------------------
