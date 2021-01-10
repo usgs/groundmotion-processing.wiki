@@ -1,5 +1,5 @@
-The `gmrecords` command is the main way to use this code from the command line. There are numerous subcommands, which are described by the help for the `eqprocess` command:
-```
+The `gmrecords` command is the main way to use this code from the command line. There are numerous subcommands, which are described by the help for the `gmrecords` command:
+```console
 $ gmrecords -h
 usage: gmrecords [-h] [-d | -q] [-v] <command> <aliases> ...
 
@@ -40,7 +40,7 @@ Subcommands:
 Note that many of the subcommands include aliases for more concise command line calls. 
 
 Each subcommand also has it's own arguments, which are described by their help entry. For example:
-```
+```console
 $ gmrecords assemble -h
 usage: gmrecords assemble [-h] [-e EVENTID [EVENTID ...]] [-t TEXTFILE]
                           [--info ID TIME LAT LON DEPTH MAG MAG_TYPE] [-d DATA_SOURCE] [-o]
