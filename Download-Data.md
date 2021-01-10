@@ -1,5 +1,5 @@
 For the purpose of this wiki, we will be working with a directory project. After you have run `gmrecords init` in a directory, it will have the following structure:
-```
+```console
 $ tree .
 .
 ├── conf
@@ -12,7 +12,7 @@ To speed up and simplify this example, please edit `config.yml` to reduce the de
     radius: 0.2
 ```
 The arguments for the `download` subcommand are described with the `help` option
-```
+```console
 $ gmrecords download -h
 usage: gmrecords download [-h] [-e EVENTID [EVENTID ...]] [-t TEXTFILE]
                           [--info ID TIME LAT LON DEPTH MAG MAG_TYPE]
@@ -29,7 +29,7 @@ optional arguments:
                         Single event information as ID TIME(YYYY-MM-DDTHH:MM:SS) LAT LON DEP MAG.
 ```
 For this exercise, we will simply select a single event using the `-e` flag. We have clipped out much of the session log here that simply gives verbose information about FDSN connections
-```
+```console
 $ gmrecords download -e ci38038071
 INFO 2021-01-06 20:13:59 | gmrecords.__init__: Logging level includes INFO.
 --------------------------------------------------------------------------------
@@ -56,7 +56,7 @@ INFO 2021-01-06 20:14:00 | download.main: Starting event: ci38038071
     CI.Q0046.01.HNZ | 2018-08-29T02:32:58.330000Z - 2018-08-29T02:37:21.065000Z | 200.0 Hz, 52548 samples (passed)
 ```
 The `download` subcommand organizes data into a `raw` directory, within an event directory (named as the event id), within the project's data directory. The downloaded data can be see in the directory tree
-```
+```console
 $ tree .
 .
 ├── conf
