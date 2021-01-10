@@ -1,5 +1,5 @@
 The `compute_station_metrics` (or `sm` for short) subcommand computes station metrics (like epicentral distance) and add them to the ASDF workspace file. 
-```
+```console
 $ gmrecords compute_station_metrics
 INFO 2021-01-07 20:57:11 | gmrecords.__init__: Logging level includes INFO.
 --------------------------------------------------------------------------------
