@@ -1,8 +1,8 @@
-The `eqprocess` command line program makes use of "projects". A project simply defines a data directory and a configuration file, and you can configure as many projects as you want, and it is possible for projects to share config directories. There are two ways to manage projects:
-  1. By "initializing" a directory (with `eqprocess init`). This will create `conf` and `data` subdirectories. When the `eqprocess` command is called from this project directory, it will use these subdirectories to manage data and the configuration options. We refer to these projects as ***directory projects***. 
-  2. By creating projects (with `eqprocess projects -c`) for which the data and config files can be set to any arbitrary directory on your system. These projects can be selected for use with the `eqprocess` command regardless of the directory where the command is invoked. We refer to these projects as ***system-level projects***.
+The `gmrecords` command line program makes use of "projects". A project simply defines a data directory and a configuration file, and you can configure as many projects as you want, and it is possible for projects to share config directories. There are two ways to manage projects:
+  1. By "initializing" a directory (with `gmrecords init`). This will create `conf` and `data` subdirectories. When the `gmrecords` command is called from this project directory, it will use these subdirectories to manage data and the configuration options. We refer to these projects as ***directory projects***. 
+  2. By creating projects (with `gmrecords projects -c`) for which the data and config files can be set to any arbitrary directory on your system. These projects can be selected for use with the `gmrecords` command regardless of the directory where the command is invoked. We refer to these projects as ***system-level projects***.
 
-If you run the `eqprocess` command in a directory that is not a *directory project*, and you have not configured any *system-level* projects, then you will be prompted to create project. You will be given the option to create a directory or system-level project. 
+If you run the `gmrecords` command in a directory that is not a *directory project*, and you have not configured any *system-level* projects, then you will be prompted to create project. You will be given the option to create a directory or system-level project. 
 
 This is an example session for creating a *directory project*:
 ```console
@@ -11,9 +11,9 @@ INFO 2021-01-06 16:38:40 | gmrecords.__init__: Logging level includes INFO.
 INFO 2021-01-06 16:38:40 | init.main: Running subcommand 'init'
 
 Created project: Project: local
-	Conf Path: /Users/mrmanager/test_eqprocess/conf
-	Data Path: /Users/mrmanager/test_eqprocess/data
-Please enter your name and email. This informaitn will be added
+	Conf Path: /Users/mrmanager/test_gmrecords/conf
+	Data Path: /Users/mrmanager/test_gmrecords/data
+Please enter your name and email. This information will be added
 to the config file and reported in the provenance of the data
 processed in this project.
 	Name: Mr Manager
