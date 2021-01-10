@@ -1,5 +1,5 @@
 The `compute_waveform_metrics` (or `wm` for short) subcommand computes waveform metrics (such as spectral accelerations) and are added to the ASDF workspace file. The waveform metrics that are computed are defined in the `metrics` section of the conf file. The metrics are defined by intensity metric types (e.g., spectral acceleration vs duration) and intensity measure component (how the instrument components are combined). 
-```
+```console
 $ gmrecords wm
 INFO 2021-01-08 20:23:26 | gmrecords.__init__: Logging level includes INFO.
 --------------------------------------------------------------------------------
