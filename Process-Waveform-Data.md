@@ -1,4 +1,4 @@
-The `process_waveforms` (or just `process` for short) subcommand reads in the raw data from the ASDF workspace files that were created by the `assemble` subcommand, and then applies the waveform processing steps that are specified the the config file (in the `processing` section). The processed waveforms are then added to the ASDF workspace file.
+The `process_waveforms` (or just `process` for short) subcommand reads in the raw data from the ASDF workspace files that were created by the `assemble` subcommand, and then applies the waveform processing steps that are specified the config file (in the `processing` section). The processed waveforms are then added to the ASDF workspace file.
 
 The process subcommand arguments are
 ```console
